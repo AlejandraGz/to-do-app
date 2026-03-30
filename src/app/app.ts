@@ -1,8 +1,9 @@
 import { Component, signal } from '@angular/core';
+import { ToDoList } from './to-do-list/to-do-list';
 
 @Component({
   selector: 'app-root',
-  imports: [],
+  imports: [ToDoList],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

@@ -1,0 +1,28 @@
+<div class="container">
+    <h1>To-Do List</h1>
+
+    <div class="agregar-tarea">
+        <input [(ngModel)]="nuevaTarea" placeholder="Nueva tarea">
+        <button (click)="agregarTarea()">Agregar</button>
+    </div>
+
+    <div class="filtros">
+        <button (click)="filtro = 'todas'">Todas</button>
+        <button (click)="filtro = 'completadas'">Completadas</button>
+        <button (click)="filtro = 'pendientes'">Pendientes</button>
+    </div>
+
+    <div class="mostrar-tareas">
+        <ul>
+            <li *ngFor="let tarea of obtenerTareasFiltradas()" (click)="completarTarea(tarea)"
+                [class.completada]="tarea.completada">
+
+                <span>{{ tarea.texto }}</span>
+
+                <button (click)="eliminarTarea(tarea); $event.stopPropagation()">
+                    ❌
+                </button>
+            </li>
+        </ul>
+    </div>
+</div>

@@ -1,0 +1,142 @@
+.container {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 12px;
+    background: #f9fafb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Input + botón */
+.agregar-tarea {
+    display: flex;
+    gap: 10px;
+}
+
+.agregar-tarea input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.agregar-tarea input:focus {
+    border-color: #3b82f6;
+}
+
+.agregar-tarea button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    background: #3b82f6;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.agregar-tarea button:hover {
+    background: #2563eb;
+}
+
+/* Filtros */
+.filtros {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.filtros button {
+    flex: 1;
+    margin: 0 5px;
+    padding: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #e5e7eb;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filtros button:hover {
+    background: #d1d5db;
+}
+
+/* Lista */
+.mostrar-tareas ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+li:hover {
+    background: #f3f4f6;
+}
+li.completada {
+    background-color: #77777718;
+}
+
+/* Tarea completada */
+li.completada span {
+    text-decoration: line-through;
+    color: #9ca3af;
+}
+
+/* Botón eliminar */
+li button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+li button:hover {
+    transform: scale(1.2);
+}
+
+/* 🌞 MODO CLARO (default) */
+body {
+    background: #f3f4f6;
+    color: #111827;
+}
+
+/* 🌙 MODO OSCURO */
+body.dark {
+    background: #111827;
+    color: #f9fafb;
+}
+
+/* Contenedor */
+.container {
+    background: white;
+}
+
+/* Dark */
+body.dark .container {
+    background: #1f2937;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Inputs */
+.agregar-tarea input {
+    background: white;
+    color: black;
+}
